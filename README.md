@@ -21,7 +21,7 @@ This project automates job searching on Naukri using Python and Selenium. It ext
 
 ## ▶️ How to Run
 
-1. Clone repo
+1. Clone repo git clone https://github.com/Satyajeet-Banerjee/job-search-bot.git
 2. Install dependencies:
    pip install -r requirements.txt
 3. Create `.env` file:
